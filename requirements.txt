@@ -3,6 +3,6 @@ pandas
 numpy
 scikit-learn
 joblib
-fpdf
-datetime
-ploty
+xgboost
+plotly
+fpdf2
