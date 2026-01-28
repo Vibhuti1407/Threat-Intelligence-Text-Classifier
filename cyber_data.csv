@@ -1,0 +1,13 @@
+text,category
+"Email asking to click link for account verification and password reset","Phishing"
+"Urgent notification: unauthorized login attempt click here to secure account","Phishing"
+"Spear-phishing attachment contained a malicious macro for credential theft","Phishing"
+"Files encrypted with .locked extension and demand for bitcoin payment","Ransomware"
+"Ransom note found on server demanding payment for decryption key","Ransomware"
+"WannaCry variant spreading via SMB exploiting eternalblue to encrypt drives","Ransomware"
+"Detected trojan horse injecting code into system processes for spying","Malware"
+"Malicious executable found in temp folder acting as a keylogger","Malware"
+"Virus detected that establishes persistence via registry keys and C2 communication","Malware"
+"Web server overwhelmed by high volume of UDP flood traffic","DDoS"
+"Distributed denial of service attack peaked at 500Gbps using botnets","DDoS"
+"Website is down due to massive SYN flood and packet saturation","DDoS"
